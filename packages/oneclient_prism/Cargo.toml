@@ -1,0 +1,25 @@
+[package]
+name = "oneclient_prism"
+description = "Native Rust port of Prism Launcher's core engine (Meta API, mmc-pack, patches, jarmods, legacy Java, and modpacks)"
+version = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+repository = { workspace = true }
+authors = { workspace = true }
+
+[dependencies]
+async_zip.workspace = true
+directories.workspace = true
+futures-util.workspace = true
+regex.workspace = true
+reqwest.workspace = true
+sanitize-filename.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

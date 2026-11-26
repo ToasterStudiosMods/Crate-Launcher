@@ -1,0 +1,5 @@
+LIBRARY uwp_compat.dll
+EXPORTS
+    DllGetActivationFactory
+    DllGetClassObject
+    DllCanUnloadNow
